@@ -27,8 +27,11 @@ export default TestSuite
 
 ![Zoroaster Snapshot Example](doc/snapshot.gif)
 
+## On This Page
+
 <a name="table-of-contents"></a>
 
+- [On This Page](#on-this-page)
 - [Service Context](#service-context)
   * [Snapshot Extension](#snapshot-extension)
   * [Snapshot Source](#snapshot-source)
