@@ -6,9 +6,17 @@ _Zoroaster_ comes with an assertion library `@zoroaster/assert` that exports the
 - <kbd>throws</kbd> which is an alias for `assert-throws` for assertions on the presence of errors in synchronous and asynchronous function calls.
 - <kbd>assert</kbd> which is just `require('assert').equal`.
 
+```js
+import { equal, ok, deepEqual, throws, assert } from 'zoroaster'
+```
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/0.svg]]
+</a></p>
+
 ## throws
 
-The [`assert-throws`][5] is the best way to test whether possibly asynchronous functions throw required errors.
+The [`assert-throws`][1] library is the easiest way to test whether an asynchronous function throws expected errors.
 
 ```js
 import { throws } from '@zoroaster/assert'
