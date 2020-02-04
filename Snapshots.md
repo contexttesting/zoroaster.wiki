@@ -164,37 +164,53 @@ example/serialise/spec.js
     ✓  records missing properties
    withoutSerialisation
     ✗  serialises dates
-    | AssertionError [ERR_ASSERTION]: Example {
-    |   name: 'test',
-    |   isExample: true,
-    |   created: 2019-05-31T21:00:00.000Z } deepStrictEqual { name: 'test',
-    |   isExample: true,
-    |   created: '2019-05-31T21:00:00.000Z' }
+    | AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+    | + actual - expected
+    | + Example {
+    | +   created: 2019-05-31T21:00:00.000Z,
+    | - {
+    | -   created: '2019-05-31T21:00:00.000Z',
+    |     isExample: true,
+    |     name: 'test'
+    |   }
     | - Object
     | + Example
     ✗  records missing properties
-    | AssertionError [ERR_ASSERTION]: Example {
-    |   name: undefined,
-    |   isExample: undefined,
-    |   created: 2019-05-31T21:00:00.000Z } deepStrictEqual { created: '2019-05-31T21:00:00.000Z' }
+    | AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+    | + actual - expected
+    | + Example {
+    | +   created: 2019-05-31T21:00:00.000Z,
+    | +   isExample: undefined,
+    | +   name: undefined
+    | - {
+    | -   created: '2019-05-31T21:00:00.000Z'
+    |   }
     | - Object
     | + Example
 
 example/serialise/spec.js > withoutSerialisation > serialises dates
-  AssertionError [ERR_ASSERTION]: Example {
-    name: 'test',
-    isExample: true,
-    created: 2019-05-31T21:00:00.000Z } deepStrictEqual { name: 'test',
-    isExample: true,
-    created: '2019-05-31T21:00:00.000Z' }
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  + Example {
+  +   created: 2019-05-31T21:00:00.000Z,
+  - {
+  -   created: '2019-05-31T21:00:00.000Z',
+      isExample: true,
+      name: 'test'
+    }
   - Object
   + Example
 
 example/serialise/spec.js > withoutSerialisation > records missing properties
-  AssertionError [ERR_ASSERTION]: Example {
-    name: undefined,
-    isExample: undefined,
-    created: 2019-05-31T21:00:00.000Z } deepStrictEqual { created: '2019-05-31T21:00:00.000Z' }
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  + Example {
+  +   created: 2019-05-31T21:00:00.000Z,
+  +   isExample: undefined,
+  +   name: undefined
+  - {
+  -   created: '2019-05-31T21:00:00.000Z'
+    }
   - Object
   + Example
 
